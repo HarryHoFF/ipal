@@ -32,7 +32,7 @@ export default function Auth() {
           </svg>
         </div>
 
-        <h1>Willkommen zurück Ines</h1>
+        <h1>Willkommen Ines</h1>
 
         {error && <div className="error-message">{error}</div>}
 
